@@ -1,0 +1,6 @@
+{
+  "name": "Reyam Quick Shop",
+  "description": "A non-scrolling, app-style quick shop and personalized gifting experience for Reyam (Since 1981), Bahrain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
